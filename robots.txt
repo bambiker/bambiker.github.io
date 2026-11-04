@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bambiker.github.io/sitemap.xml
+Sitemap: https://bambiker.github.io/drycloth/sitemap.xml
+Sitemap: https://bambiker.github.io/solarwatermeter/sitemap.xml
+Sitemap: https://bambiker.github.io/flytimizer/sitemap.xml
