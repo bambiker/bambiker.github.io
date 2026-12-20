@@ -5,3 +5,6 @@ Sitemap: https://bambiker.github.io/sitemap.xml
 Sitemap: https://bambiker.github.io/drycloth/sitemap.xml
 Sitemap: https://bambiker.github.io/solarwatermeter/sitemap.xml
 Sitemap: https://bambiker.github.io/flytimizer/sitemap.xml
+Sitemap: https://bambiker.github.io/vegantorah/sitemap.xml
+Sitemap: https://bambiker.github.io/parkinfo/sitemap.xml
+Sitemap: https://bambiker.github.io/hafugeshem/sitemap.xml
