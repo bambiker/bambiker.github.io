@@ -5,7 +5,7 @@ Google shows for every page under `bambiker.github.io` (Google takes them from t
 
 - `index.html` – the home page, with the `WebSite` structured data for the site name
 - `icon.svg`, `favicon-48.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` – the icon
-- `robots.txt` – points to the sitemaps of the projects
+- `robots.txt` – points to the sitemaps of the projects, and keeps AI crawlers away from the parkinfo data files
 - `google270ec953f71a545c.html` – Google Search Console verification
 
 Don't add a `CNAME` file here: a custom domain on this repository would move all the project sites
